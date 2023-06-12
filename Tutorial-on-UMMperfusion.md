@@ -1,7 +1,7 @@
-#Input Requirements
+# Input Requirements
 To analyze (preclinical) image data with UMMPerfusion, the image data need to be converted into DICOM prior to the analysis. Visual inspection is required to check that all slices are aligned as time advances. Slices with clear motion artifacts should be removed. More robustly, data with slight movements can be recovered by coregistration images to suitable baseline image(s).
 
-#Example step by step walk through for the Deconvolution Analysis
+# Example step by step walk through for the Deconvolution Analysis
 The following steps are based on the UMMPerfusion plugin [[12](https://link.springer.com/protocol/10.1007/978-1-0716-0978-1_38#ref-CR12)] and the DICOM workstation OsiriX.
 
 1. Open the dataset in the Osirix 4D-viewer 
