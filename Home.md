@@ -1,6 +1,7 @@
 # UMMPerfusion - Open Source Perfusion Analysis Plugin for OsiriX and Horos
 
-Algorithms used in this plugin are based on the work of S.Sourbron: Platform for Research in Medical Imgaging https://github.com/plaresmedima/PMI-0.4
+
+We developed a generic Open Source magnetic resonance imaging (MRI) perfusion analysis tool for quantitative parameter mapping to be used in a clinical workflow and methods for quality management of perfusion data. We implemented several approaches including compartment models and pixel-by-pixel deconvolution approaches to quantify T1-weighted contrast-enhanced dynamic MR imaging (DCE-MRI) perfusion data as an OsiriX/Horos plug-in. Algorithms used in this plugin are based on the work of S.Sourbron written in IDL: Platform for Research in Medical Imgaging https://github.com/plaresmedima/PMI-0.4
 
 If you use this code and the plugin please cite:
 
